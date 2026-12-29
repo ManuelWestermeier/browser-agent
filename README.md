@@ -31,6 +31,9 @@ Chrome/Chromium muss installiert sein (wird gesucht; sonst `CHROME_PATH` setzen)
 Ohne Key läuft alles in **DEMO** — Kontexte, Teach, Files und Tool-Traces
 funktionieren, es wird nur kein Modell aufgerufen.
 
+**Kein Docker, kein Container, kein Build.** Ein Node-Prozess, ein Port, eine
+Dependency (`playwright-core`). Start = `npm start`, Stop = `Ctrl+C`.
+
 ```bash
 npm run doctor                    # was auf dieser Maschine geht, und was fehlt
 npm run models                    # echte Preise von OpenRouter ziehen, <= Cap filtern
@@ -146,3 +149,5 @@ docs/           Architektur, Modelle, Contexts, Tools, Stealth, Teach, Security,
 | [docs/SECURITY.md](docs/SECURITY.md) | Auto-Modus, Sandbox, Token, Netzwerk |
 | [docs/API.md](docs/API.md) | HTTP-Endpunkte für eigene Clients |
 | [docs/KNOWLEDGE.md](docs/KNOWLEDGE.md) | Wissensquellen, die wirklich weiterhelfen |
+| [TESTING.md](TESTING.md) | 21 konkrete Prüfungen zum Abarbeiten (auch für Coding-Agenten) |
+| [CLAUDE.md](CLAUDE.md) | Projektregeln, Landkarte und bekannte Grenzen — für Claude Code u. a. |
