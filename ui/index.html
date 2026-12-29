@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>browser-agent</title>
+    <link rel="stylesheet" href="/app.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='1' width='14' height='14' fill='none' stroke='%23111'/><rect x='4' y='4' width='4' height='4' fill='%23111'/></svg>" />
+  </head>
+  <body>
+    <app-shell>
+      <header id="top">
+        <div id="brand">
+          <span class="mark"></span>
+          <span class="word">browser-agent</span>
+        </div>
+        <div id="top-meta"></div>
+        <div id="top-actions">
+          <button id="btn-new" class="btn" title="neuer context (n)">+ context</button>
+          <button id="btn-run" class="btn" title="starten (⌘↵)">run</button>
+          <button id="btn-stop" class="btn" title="stoppen (esc)">stop</button>
+        </div>
+      </header>
+
+      <main>
+        <nav id="rail">
+          <div class="rail-head"><span>contexts</span><span id="ctx-count" class="dim"></span></div>
+          <div id="ctx-list" class="list"></div>
+          <div id="ctx-new" class="inline-form" hidden>
+            <input id="new-name" placeholder="name" autocomplete="off" spellcheck="false" />
+            <button id="new-mode" class="btn tiny" data-mode="managed">managed</button>
+            <button id="new-ok" class="btn tiny">create</button>
+          </div>
+          <div class="rail-head"><span>agents</span><span id="agent-count" class="dim"></span></div>
+          <div id="agent-list" class="list"></div>
+        </nav>
+
+        <section id="stage">
+          <div id="tabs"></div>
+          <div id="panel"></div>
+          <form id="composer">
+            <span id="composer-target" class="dim"></span>
+            <input id="cmd" placeholder="Aufgabe beschreiben …  (⌘↵)" autocomplete="off" spellcheck="false" />
+            <button class="btn" type="submit">run</button>
+          </form>
+        </section>
+
+        <aside id="side">
+          <div class="rail-head"><span>activity</span><span id="log-clear" class="link">clear</span></div>
+          <div id="log"></div>
+        </aside>
+      </main>
+
+      <footer id="statusbar"></footer>
+    </app-shell>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

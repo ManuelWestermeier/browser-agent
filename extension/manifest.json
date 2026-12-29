@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "browser-agent bridge",
+  "version": "0.1.0",
+  "description": "Connects your own browser tab to the local browser-agent: record skills, let the agent fill forms, drive the page.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*", "<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "action": { "default_title": "browser-agent (Alt+Shift+A)" },
+  "commands": {
+    "toggle-panel": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "Prompt-Feld öffnen"
+    },
+    "toggle-record": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "Teach-Recording starten/stoppen"
+    }
+  }
+}

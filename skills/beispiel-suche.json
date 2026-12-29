@@ -1,0 +1,14 @@
+{
+  "id": "sk_example_search",
+  "name": "beispiel-suche",
+  "host": "duckduckgo.com",
+  "source": "file",
+  "note": "Beispiel für das Skill-Format. Kopiere die Datei, ändere Selektoren und Werte — oder lass sie von teach mode erzeugen. {{env:NAME}} wird beim Abspielen aus .env ersetzt.",
+  "createdAt": "2025-12-29T00:00:00.000Z",
+  "steps": [
+    { "action": "goto", "url": "https://duckduckgo.com/" },
+    { "action": "fill", "selector": "input[name=q]", "value": "browser automation ohne bot erkennung", "label": "Suche", "submit": true },
+    { "action": "wait", "ms": 1200 },
+    { "action": "extract", "selector": "[data-testid=result]", "max": 3000 }
+  ]
+}

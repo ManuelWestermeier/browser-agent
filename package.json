@@ -1,0 +1,20 @@
+{
+  "name": "browser-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-context browser agent workspace: isolated browser contexts, cheap OpenRouter models, filesystem/shell/media tools, teach mode via extension.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "doctor": "node server/doctor.js",
+    "models": "node server/models-refresh.js",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

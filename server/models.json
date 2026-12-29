@@ -1,0 +1,84 @@
+{
+  "_note": "Bundled fallback catalogue. Prices are USD per 1M tokens and only used until the app can reach openrouter.ai/api/v1/models (POST /api/models/refresh). Live data always wins and is filtered by price + tool support.",
+  "pricesVerified": false,
+  "updated": "2025-12-29",
+  "models": [
+    {
+      "id": "mistralai/mistral-small-3.2-24b-instruct",
+      "label": "Mistral Small 3.2 24B",
+      "prompt": 0.06,
+      "completion": 0.18,
+      "tools": true,
+      "vision": true,
+      "context": 128000,
+      "tier": "best-tools",
+      "why": "Cheapest model that reliably emits multi-step tool calls. Default for browsing."
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "label": "Qwen3 30B A3B Instruct",
+      "prompt": 0.048,
+      "completion": 0.19,
+      "tools": true,
+      "vision": false,
+      "context": 262144,
+      "tier": "long-context",
+      "why": "MoE, 3B active params: fast, huge context, good at long DOM snapshots."
+    },
+    {
+      "id": "amazon/nova-micro-v1",
+      "label": "Nova Micro",
+      "prompt": 0.035,
+      "completion": 0.14,
+      "tools": true,
+      "vision": false,
+      "context": 128000,
+      "tier": "cheapest",
+      "why": "Very cheap, tool calls work, but short and literal — good for scripted skills."
+    },
+    {
+      "id": "cohere/command-r7b-12-2024",
+      "label": "Command R7B",
+      "prompt": 0.0375,
+      "completion": 0.15,
+      "tools": true,
+      "vision": false,
+      "context": 128000,
+      "tier": "cheapest",
+      "why": "Solid structured output, cheap; weaker at long multi-step plans."
+    },
+    {
+      "id": "mistralai/mistral-nemo",
+      "label": "Mistral Nemo 12B",
+      "prompt": 0.02,
+      "completion": 0.04,
+      "tools": true,
+      "vision": false,
+      "context": 128000,
+      "tier": "cheapest",
+      "why": "Almost free. Use for classification, extraction, teach-mode skill summaries."
+    },
+    {
+      "id": "qwen/qwen3-4b",
+      "label": "Qwen3 4B",
+      "prompt": 0.03,
+      "completion": 0.1,
+      "tools": true,
+      "vision": false,
+      "context": 131072,
+      "tier": "cheapest",
+      "why": "Tiny reasoning model; fine for single-tool turns."
+    },
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "label": "Llama 3.1 8B",
+      "prompt": 0.02,
+      "completion": 0.05,
+      "tools": true,
+      "vision": false,
+      "context": 131072,
+      "tier": "cheapest",
+      "why": "Old but very cheap and predictable JSON."
+    }
+  ]
+}
